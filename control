@@ -2,7 +2,7 @@ Package: com.podpod123.gsaconnectionpatch
 Name: GSAConnectionPatch
 Version: 1.0
 Architecture: iphoneos-arm
-Description: A tweak that forces a fresh connection on Apple ID auth sessions because the GSA server is picky about it
+Description: A tweak that forces a fresh connection on Apple ID auth sessions because the GSA server is picky about it. In other words, fix the "Verification Failed" error.
 Maintainer: Pod <pod@podpod123.com>
 Author: Pod <pod@podpod123.com>
 Section: Tweaks
