@@ -1,0 +1,3 @@
+#!/bin/bash
+echo Restarting akd...
+killall -9 akd || true
