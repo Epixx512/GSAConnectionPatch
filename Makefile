@@ -1,5 +1,5 @@
 TARGET := iphone:clang:7.0:9.0
-INSTALL_TARGET_PROCESSES = akd
+INSTALL_TARGET_PROCESSES = akd itunesstored
 ARCHS = armv7 armv7s arm64
 
 
