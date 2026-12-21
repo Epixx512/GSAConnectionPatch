@@ -1,1 +1,1 @@
-{ Filter = { Executables = ( "akd", "itunesstored" ); }; }
+{ Filter = { Bundles = ( "com.apple.AuthKit", "com.apple.AppleIDAuthSupport" ); }; }
